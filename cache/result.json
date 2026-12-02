@@ -1,22 +1,22 @@
 {
   "version": "v4",
-  "cur_date": "2026-12-01",
-  "target_date": "2026-12-01",
+  "cur_date": "2026-12-02",
+  "target_date": "2026-12-02",
   "estimation_mode": "settled",
-  "estimation_label": "今日官方净值（2026-12-01）",
-  "market_session": "pre_open",
+  "estimation_label": "今日官方净值（2026-12-02）",
+  "market_session": "trading",
   "is_official_published": true,
-  "nav_latest_date": "2026-11-30",
-  "nav_prev": 0.3877,
-  "nav_prev_date": "2026-11-30",
+  "nav_latest_date": "2026-12-01",
+  "nav_prev": 0.3752,
+  "nav_prev_date": "2026-12-01",
   "date_check_ok": true,
   "date_problems": [],
   "models": {
-    "P1_Q2静态": 7.78,
-    "P2_调仓替代": 7.25,
-    "P3_行业因子": 7.09,
-    "P4_层级组合": 7.38,
-    "P5_个股辅助": 6.85
+    "P1_Q2静态": 2.31,
+    "P2_调仓替代": 2.3,
+    "P3_行业因子": 1.9,
+    "P4_层级组合": 1.93,
+    "P5_个股辅助": 2.71
   },
   "model_weights": {
     "P4_层级组合": 1.0,
@@ -61,17 +61,17 @@
     "n_active": 1,
     "provisional_capped": [],
     "model_mae_used": {
-      "P1_Q2静态": 0.925,
-      "P2_调仓替代": 0.888,
-      "P3_行业因子": 0.855,
-      "P4_层级组合": 0.841,
-      "P5_个股辅助": 0.855
+      "P1_Q2静态": 0.901,
+      "P2_调仓替代": 0.869,
+      "P3_行业因子": 0.837,
+      "P4_层级组合": 0.825,
+      "P5_个股辅助": 0.837
     },
     "group_mae": {
-      "G1_静态基准": 0.925,
-      "G2_调仓替代": 0.888,
-      "G3_行业暴露": 0.841,
-      "G4_个股反推": 0.855
+      "G1_静态基准": 0.901,
+      "G2_调仓替代": 0.869,
+      "G3_行业暴露": 0.825,
+      "G4_个股反推": 0.837
     },
     "p5_mae_source": "代理值 max(MAE_P3, 0.4)，权重将被硬性封顶",
     "p5_is_real_oos": false,
@@ -79,37 +79,35 @@
   },
   "data_hygiene": {
     "has_intraday_snapshot": true,
-    "intraday_date": "2026-12-01",
-    "intraday_settled": false,
-    "unsettled_dates": [
-      "2026-12-01"
-    ],
+    "intraday_date": "2026-12-02",
+    "intraday_settled": true,
+    "unsettled_dates": [],
     "stripped_rows": 0,
     "note": "klines.json 只含正式收盘价；盘中实时价存 intraday.json，不参与滚动回归/误差统计/回测"
   },
   "caliber_decision": null,
-  "P_final": 7.38,
-  "bias_correction": 0.05,
+  "P_final": 1.93,
+  "bias_correction": -0.1,
   "bias_detail": {
-    "med20": -0.0241,
-    "med40": 0.0027,
-    "ewma": 0.1298,
-    "raw": 0.0529,
-    "applied": 0.0529,
-    "divergence": 0.1539,
-    "shrink": 1.0,
-    "stable": true,
+    "med20": -0.2754,
+    "med40": -0.0258,
+    "ewma": 0.0785,
+    "raw": -0.0984,
+    "applied": -0.0974,
+    "divergence": 0.3539,
+    "shrink": 0.989,
+    "stable": false,
     "n": 60
   },
-  "P_final_corr": 7.43,
-  "nav_center": 0.4165,
+  "P_final_corr": 1.83,
+  "nav_center": 0.3821,
   "band_pct": [
-    5.55,
-    9.31
+    -0.03,
+    3.7
   ],
-  "model_spread_pct": 0.94,
-  "theta_pcb": 0.0673,
-  "theta_mkt": 0.1498,
+  "model_spread_pct": 0.81,
+  "theta_pcb": 0.0585,
+  "theta_mkt": 0.1375,
   "pcb_signal": "弱信号",
   "pcb_evidence": {
     "C1_多窗口为正": true,
@@ -117,52 +115,52 @@
     "C3_加PCB后MAE下降": true,
     "C4_个股反推独立证据": true,
     "C5_多篮子一致": false,
-    "theta_slope": 0.01092,
-    "mae_gain_pp": 0.0042,
-    "beta_pcb": 0.0249,
-    "theta_now": 0.0673,
+    "theta_slope": 0.00743,
+    "mae_gain_pp": 0.0036,
+    "beta_pcb": 0.0228,
+    "theta_now": 0.0585,
     "windows_pcb": [
-      0.1161,
-      0.0877,
-      0.0144
+      0.116,
+      0.0988,
+      0.0149
     ]
   },
-  "pcb_mae_with": 0.855,
-  "pcb_mae_without": 0.859,
+  "pcb_mae_with": 0.837,
+  "pcb_mae_without": 0.841,
   "pcb_basket_loo": [
     0.0,
     0.0,
-    0.0583
+    0.0566
   ],
   "pcb_sensitivity": {
-    "60": 0.0144,
-    "20": 0.0877,
-    "10": 0.1161
+    "60": 0.0149,
+    "20": 0.0988,
+    "10": 0.116
   },
   "exposure": {
-    "光通信": 0.6225,
-    "PCB": 0.0249,
-    "半导体": 0.2596,
-    "市场": 0.0422
+    "光通信": 0.6267,
+    "PCB": 0.0228,
+    "半导体": 0.2692,
+    "市场": 0.0597
   },
-  "residual": 0.0508,
+  "residual": 0.0217,
   "confidence": "中等",
-  "confidence_score": 74,
+  "confidence_score": 73,
   "confidence_detail": {
-    "mae": 21.5,
-    "spread": 21.9,
-    "theta": 11.7,
-    "bias": 9.9,
+    "mae": 22.1,
+    "spread": 22.8,
+    "theta": 12.5,
+    "bias": 6.9,
     "data": 9.1
   },
   "mae": {
-    "P1": 0.93,
-    "P2": 0.89,
-    "P3": 0.85,
-    "P4": 0.84,
+    "P1": 0.9,
+    "P2": 0.87,
+    "P3": 0.84,
+    "P4": 0.83,
     "P5": null
   },
-  "oos_err_std_pct": 1.26,
+  "oos_err_std_pct": 1.24,
   "top10_coverage": 0.8316,
   "top10_coverage_live": 0.8316,
   "top10_live_count": 10,
@@ -177,21 +175,21 @@
     "nav_lag_days": 1
   },
   "intraday": {
-    "optical": 8.9,
-    "pcb": 6.66,
-    "semis": 4.57,
-    "market": 4.72,
-    "q2_now": 7.78
+    "optical": 2.73,
+    "pcb": 4.32,
+    "semis": 0.03,
+    "market": 1.39,
+    "q2_now": 2.31
   },
   "factor_corr": {
-    "opt_pcb": 0.821
+    "opt_pcb": 0.826
   },
-  "official_nav": 0.3877,
-  "official_chg": 8.72,
-  "official_date": "2026-11-30",
+  "official_nav": 0.3752,
+  "official_chg": -3.22,
+  "official_date": "2026-12-01",
   "market_state": {
     "regime": "range",
-    "trend_pct": -1.02,
+    "trend_pct": -3.53,
     "vol_pct": 3.82,
     "n": 21
   }

@@ -1,129 +1,129 @@
 {
-  "window": "2026-09-08~2026-12-08 (60d)",
-  "alpha": 3e-06,
-  "lasso_r2": 0.966,
-  "nnls_r2": 0.895,
+  "window": "2026-09-09~2026-12-09 (60d)",
+  "alpha": 5e-06,
+  "lasso_r2": 0.962,
+  "nnls_r2": 0.892,
   "today_return_pct": {
-    "lasso": 1.67,
-    "nnls": 1.57
+    "lasso": 1.59,
+    "nnls": 1.53
   },
   "group_exposure_lasso": {
-    "semis": 0.0596,
-    "pcb": 0.0975,
-    "optical": 0.451,
+    "pcb": 0.0988,
+    "distract": 0.3541,
+    "optical": 0.4788,
     "market": 0.0,
-    "distract": 0.3919
+    "semis": 0.0682
   },
-  "distract_total_weight": 0.3919,
-  "corr_with_q2": 0.132,
+  "distract_total_weight": 0.3541,
+  "corr_with_q2": 0.032,
   "top_holdings": [
     {
       "code": "600519",
       "name": "贵州茅台",
       "group": "distract",
-      "weight": 0.1805,
+      "weight": 0.2297,
       "ci_lo": 0.0,
-      "ci_hi": 0.5623,
-      "sel_freq": 0.845
-    },
-    {
-      "code": "601318",
-      "name": "中国平安",
-      "group": "distract",
-      "weight": 0.0918,
-      "ci_lo": 0.0,
-      "ci_hi": 0.4422,
-      "sel_freq": 0.725
+      "ci_hi": 0.5885,
+      "sel_freq": 0.88
     },
     {
       "code": "688048",
       "name": "长光华芯",
       "group": "optical",
-      "weight": 0.0911,
-      "ci_lo": 0.0293,
-      "ci_hi": 0.2004,
-      "sel_freq": 0.97
-    },
-    {
-      "code": "688025",
-      "name": "杰普特",
-      "group": "optical",
-      "weight": 0.0897,
-      "ci_lo": 0.0379,
-      "ci_hi": 0.179,
-      "sel_freq": 0.98
+      "weight": 0.1097,
+      "ci_lo": 0.0,
+      "ci_hi": 0.2206,
+      "sel_freq": 0.935
     },
     {
       "code": "688313",
       "name": "仕佳光子",
       "group": "optical",
-      "weight": 0.074,
+      "weight": 0.0876,
       "ci_lo": 0.0,
-      "ci_hi": 0.1955,
-      "sel_freq": 0.775
+      "ci_hi": 0.2037,
+      "sel_freq": 0.765
     },
     {
-      "code": "688498",
-      "name": "源杰科技",
+      "code": "688025",
+      "name": "杰普特",
       "group": "optical",
-      "weight": 0.0683,
-      "ci_lo": 0.0,
-      "ci_hi": 0.1544,
-      "sel_freq": 0.89
-    },
-    {
-      "code": "000858",
-      "name": "五粮液",
-      "group": "distract",
-      "weight": 0.0653,
-      "ci_lo": 0.0,
-      "ci_hi": 0.2002,
-      "sel_freq": 0.48
+      "weight": 0.0747,
+      "ci_lo": 0.0153,
+      "ci_hi": 0.1522,
+      "sel_freq": 0.965
     },
     {
       "code": "688981",
       "name": "中芯国际",
       "group": "semis",
-      "weight": 0.0596,
+      "weight": 0.0682,
       "ci_lo": 0.0,
-      "ci_hi": 0.1343,
-      "sel_freq": 0.785
-    },
-    {
-      "code": "600276",
-      "name": "恒瑞医药",
-      "group": "distract",
-      "weight": 0.0542,
-      "ci_lo": 0.0,
-      "ci_hi": 0.1745,
-      "sel_freq": 0.77
+      "ci_hi": 0.1647,
+      "sel_freq": 0.84
     },
     {
       "code": "002916",
       "name": "深南电路",
       "group": "pcb",
-      "weight": 0.0525,
+      "weight": 0.0615,
       "ci_lo": 0.0,
-      "ci_hi": 0.1533,
-      "sel_freq": 0.79
+      "ci_hi": 0.1625,
+      "sel_freq": 0.81
+    },
+    {
+      "code": "000858",
+      "name": "五粮液",
+      "group": "distract",
+      "weight": 0.0586,
+      "ci_lo": 0.0,
+      "ci_hi": 0.2172,
+      "sel_freq": 0.55
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "group": "optical",
+      "weight": 0.0553,
+      "ci_lo": 0.0,
+      "ci_hi": 0.1541,
+      "sel_freq": 0.845
+    },
+    {
+      "code": "688498",
+      "name": "源杰科技",
+      "group": "optical",
+      "weight": 0.0484,
+      "ci_lo": 0.0,
+      "ci_hi": 0.1542,
+      "sel_freq": 0.77
+    },
+    {
+      "code": "300570",
+      "name": "太辰光",
+      "group": "optical",
+      "weight": 0.0445,
+      "ci_lo": 0.0,
+      "ci_hi": 0.1864,
+      "sel_freq": 0.83
     },
     {
       "code": "300548",
       "name": "博创科技",
       "group": "optical",
-      "weight": 0.0523,
+      "weight": 0.0444,
       "ci_lo": 0.0,
-      "ci_hi": 0.2038,
-      "sel_freq": 0.735
+      "ci_hi": 0.1998,
+      "sel_freq": 0.655
     },
     {
-      "code": "002463",
-      "name": "沪电股份",
-      "group": "pcb",
-      "weight": 0.045,
+      "code": "600276",
+      "name": "恒瑞医药",
+      "group": "distract",
+      "weight": 0.0394,
       "ci_lo": 0.0,
-      "ci_hi": 0.1798,
-      "sel_freq": 0.675
+      "ci_hi": 0.1564,
+      "sel_freq": 0.745
     }
   ],
   "universe_size": 25

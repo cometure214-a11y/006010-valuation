@@ -1,129 +1,129 @@
 {
-  "window": "2026-09-15~2026-12-15 (60d)",
+  "window": "2026-09-16~2026-12-16 (60d)",
   "alpha": 3e-06,
-  "lasso_r2": 0.963,
-  "nnls_r2": 0.897,
+  "lasso_r2": 0.958,
+  "nnls_r2": 0.893,
   "today_return_pct": {
-    "lasso": 2.19,
-    "nnls": 2.18
+    "lasso": 1.28,
+    "nnls": 1.21
   },
   "group_exposure_lasso": {
-    "semis": 0.0742,
-    "pcb": 0.0961,
     "market": 0.0,
-    "distract": 0.4053,
-    "optical": 0.4244
+    "semis": 0.0823,
+    "pcb": 0.1208,
+    "optical": 0.4083,
+    "distract": 0.3886
   },
-  "distract_total_weight": 0.4053,
-  "corr_with_q2": 0.285,
+  "distract_total_weight": 0.3886,
+  "corr_with_q2": 0.151,
   "top_holdings": [
     {
       "code": "600519",
       "name": "贵州茅台",
       "group": "distract",
-      "weight": 0.2374,
-      "ci_lo": 0.0,
-      "ci_hi": 0.672,
-      "sel_freq": 0.94
+      "weight": 0.2522,
+      "ci_lo": 0.022,
+      "ci_hi": 0.6509,
+      "sel_freq": 0.955
     },
     {
       "code": "688048",
       "name": "长光华芯",
       "group": "optical",
-      "weight": 0.0988,
-      "ci_lo": 0.0272,
-      "ci_hi": 0.2509,
-      "sel_freq": 0.96
+      "weight": 0.1292,
+      "ci_lo": 0.006,
+      "ci_hi": 0.2762,
+      "sel_freq": 0.945
     },
     {
       "code": "688313",
       "name": "仕佳光子",
       "group": "optical",
-      "weight": 0.0897,
+      "weight": 0.1043,
       "ci_lo": 0.0,
-      "ci_hi": 0.2056,
-      "sel_freq": 0.76
+      "ci_hi": 0.2267,
+      "sel_freq": 0.86
+    },
+    {
+      "code": "002916",
+      "name": "深南电路",
+      "group": "pcb",
+      "weight": 0.0986,
+      "ci_lo": 0.0,
+      "ci_hi": 0.2153,
+      "sel_freq": 0.91
+    },
+    {
+      "code": "688981",
+      "name": "中芯国际",
+      "group": "semis",
+      "weight": 0.0823,
+      "ci_lo": 0.0,
+      "ci_hi": 0.1879,
+      "sel_freq": 0.92
     },
     {
       "code": "600276",
       "name": "恒瑞医药",
       "group": "distract",
-      "weight": 0.0883,
+      "weight": 0.0739,
       "ci_lo": 0.0,
-      "ci_hi": 0.2195,
+      "ci_hi": 0.2335,
       "sel_freq": 0.88
     },
     {
       "code": "000858",
       "name": "五粮液",
       "group": "distract",
-      "weight": 0.0797,
+      "weight": 0.0625,
       "ci_lo": 0.0,
-      "ci_hi": 0.2431,
-      "sel_freq": 0.57
+      "ci_hi": 0.211,
+      "sel_freq": 0.42
     },
     {
       "code": "688025",
       "name": "杰普特",
       "group": "optical",
-      "weight": 0.0764,
-      "ci_lo": 0.0029,
-      "ci_hi": 0.1691,
-      "sel_freq": 0.94
-    },
-    {
-      "code": "688981",
-      "name": "中芯国际",
-      "group": "semis",
-      "weight": 0.0742,
+      "weight": 0.0558,
       "ci_lo": 0.0,
-      "ci_hi": 0.1617,
-      "sel_freq": 0.82
+      "ci_hi": 0.1334,
+      "sel_freq": 0.81
     },
     {
-      "code": "688498",
-      "name": "源杰科技",
+      "code": "300570",
+      "name": "太辰光",
       "group": "optical",
-      "weight": 0.0592,
+      "weight": 0.0303,
       "ci_lo": 0.0,
-      "ci_hi": 0.1556,
-      "sel_freq": 0.86
-    },
-    {
-      "code": "002463",
-      "name": "沪电股份",
-      "group": "pcb",
-      "weight": 0.0503,
-      "ci_lo": 0.0,
-      "ci_hi": 0.1802,
-      "sel_freq": 0.68
-    },
-    {
-      "code": "002916",
-      "name": "深南电路",
-      "group": "pcb",
-      "weight": 0.0458,
-      "ci_lo": 0.0,
-      "ci_hi": 0.1509,
-      "sel_freq": 0.715
+      "ci_hi": 0.1432,
+      "sel_freq": 0.705
     },
     {
       "code": "300620",
       "name": "光库科技",
       "group": "optical",
-      "weight": 0.0269,
+      "weight": 0.0285,
       "ci_lo": 0.0,
-      "ci_hi": 0.126,
-      "sel_freq": 0.595
+      "ci_hi": 0.1333,
+      "sel_freq": 0.645
     },
     {
       "code": "300308",
       "name": "中际旭创",
       "group": "optical",
-      "weight": 0.0252,
+      "weight": 0.0255,
       "ci_lo": 0.0,
-      "ci_hi": 0.1548,
-      "sel_freq": 0.655
+      "ci_hi": 0.1236,
+      "sel_freq": 0.575
+    },
+    {
+      "code": "002463",
+      "name": "沪电股份",
+      "group": "pcb",
+      "weight": 0.0222,
+      "ci_lo": 0.0,
+      "ci_hi": 0.1638,
+      "sel_freq": 0.51
     }
   ],
   "universe_size": 25

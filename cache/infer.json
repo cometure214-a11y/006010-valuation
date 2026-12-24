@@ -1,129 +1,129 @@
 {
-  "window": "2026-09-23~2026-12-23 (60d)",
-  "alpha": 8e-06,
+  "window": "2026-09-24~2026-12-24 (60d)",
+  "alpha": 6e-06,
   "lasso_r2": 0.952,
-  "nnls_r2": 0.878,
+  "nnls_r2": 0.877,
   "today_return_pct": {
-    "lasso": -3.84,
-    "nnls": -3.66
+    "lasso": 0.35,
+    "nnls": 0.25
   },
   "group_exposure_lasso": {
-    "semis": 0.1069,
-    "pcb": 0.1075,
-    "optical": 0.4206,
-    "distract": 0.365,
-    "market": 0.0
+    "semis": 0.1007,
+    "pcb": 0.1081,
+    "market": 0.0,
+    "optical": 0.4082,
+    "distract": 0.3831
   },
-  "distract_total_weight": 0.365,
-  "corr_with_q2": 0.179,
+  "distract_total_weight": 0.3831,
+  "corr_with_q2": 0.188,
   "top_holdings": [
     {
       "code": "600519",
       "name": "贵州茅台",
       "group": "distract",
-      "weight": 0.2033,
-      "ci_lo": 0.0213,
-      "ci_hi": 0.6176,
-      "sel_freq": 0.955
+      "weight": 0.2162,
+      "ci_lo": 0.0111,
+      "ci_hi": 0.6136,
+      "sel_freq": 0.95
     },
     {
       "code": "688048",
       "name": "长光华芯",
       "group": "optical",
-      "weight": 0.1242,
+      "weight": 0.1182,
       "ci_lo": 0.0,
-      "ci_hi": 0.2353,
+      "ci_hi": 0.2437,
       "sel_freq": 0.895
     },
     {
       "code": "688313",
       "name": "仕佳光子",
       "group": "optical",
-      "weight": 0.1171,
+      "weight": 0.114,
       "ci_lo": 0.0,
-      "ci_hi": 0.2466,
-      "sel_freq": 0.86
+      "ci_hi": 0.237,
+      "sel_freq": 0.89
     },
     {
       "code": "002916",
       "name": "深南电路",
       "group": "pcb",
-      "weight": 0.1075,
+      "weight": 0.1081,
       "ci_lo": 0.0,
-      "ci_hi": 0.2224,
-      "sel_freq": 0.865
-    },
-    {
-      "code": "688981",
-      "name": "中芯国际",
-      "group": "semis",
-      "weight": 0.0925,
-      "ci_lo": 0.0,
-      "ci_hi": 0.1686,
-      "sel_freq": 0.885
+      "ci_hi": 0.2139,
+      "sel_freq": 0.84
     },
     {
       "code": "600276",
       "name": "恒瑞医药",
       "group": "distract",
-      "weight": 0.0897,
+      "weight": 0.091,
       "ci_lo": 0.0,
-      "ci_hi": 0.3009,
-      "sel_freq": 0.865
+      "ci_hi": 0.3265,
+      "sel_freq": 0.925
+    },
+    {
+      "code": "688981",
+      "name": "中芯国际",
+      "group": "semis",
+      "weight": 0.0875,
+      "ci_lo": 0.0,
+      "ci_hi": 0.1781,
+      "sel_freq": 0.87
     },
     {
       "code": "000858",
       "name": "五粮液",
       "group": "distract",
-      "weight": 0.072,
+      "weight": 0.0759,
       "ci_lo": 0.0,
-      "ci_hi": 0.2558,
-      "sel_freq": 0.56
+      "ci_hi": 0.2366,
+      "sel_freq": 0.52
     },
     {
       "code": "688025",
       "name": "杰普特",
       "group": "optical",
-      "weight": 0.0558,
+      "weight": 0.0555,
       "ci_lo": 0.0,
-      "ci_hi": 0.1355,
-      "sel_freq": 0.81
+      "ci_hi": 0.13,
+      "sel_freq": 0.76
     },
     {
       "code": "300394",
       "name": "天孚通信",
       "group": "optical",
-      "weight": 0.0399,
+      "weight": 0.0401,
       "ci_lo": 0.0,
-      "ci_hi": 0.1316,
-      "sel_freq": 0.77
-    },
-    {
-      "code": "300570",
-      "name": "太辰光",
-      "group": "optical",
-      "weight": 0.0251,
-      "ci_lo": 0.0,
-      "ci_hi": 0.1569,
-      "sel_freq": 0.68
+      "ci_hi": 0.1292,
+      "sel_freq": 0.735
     },
     {
       "code": "688498",
       "name": "源杰科技",
       "group": "optical",
-      "weight": 0.0241,
+      "weight": 0.0246,
       "ci_lo": 0.0,
-      "ci_hi": 0.1502,
-      "sel_freq": 0.545
+      "ci_hi": 0.1342,
+      "sel_freq": 0.51
+    },
+    {
+      "code": "300570",
+      "name": "太辰光",
+      "group": "optical",
+      "weight": 0.0245,
+      "ci_lo": 0.0,
+      "ci_hi": 0.1477,
+      "sel_freq": 0.7
     },
     {
       "code": "300308",
       "name": "中际旭创",
       "group": "optical",
-      "weight": 0.0208,
+      "weight": 0.0179,
       "ci_lo": 0.0,
-      "ci_hi": 0.1057,
-      "sel_freq": 0.485
+      "ci_hi": 0.1088,
+      "sel_freq": 0.51
     }
   ],
   "universe_size": 25
